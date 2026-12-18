@@ -13,6 +13,9 @@ LINE = (
 
 
 def main() -> None:
+    # Guard edit in the submit session: keep the hostage negotiation
+    # and stay comfortably under the 25-word cap.
+    assert LINE == LINE.strip() and "hostage" in LINE
     assert "\n" not in LINE and len(LINE.split()) < 25, len(LINE.split())
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
