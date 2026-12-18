@@ -1,4 +1,4 @@
-"""Two Hours Late entry, first draft after team review.
+"""Two Hours Late entry, revised after team review.
 
 Under the 25-word cap with room to spare: the snooze negotiation
 explains exactly where the two hours went.
